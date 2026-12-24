@@ -115,7 +115,7 @@ AutoIncBuild=1
 MajorVer=1
 MinorVer=22
 Release=4
-Build=3568
+Build=3572
 Debug=0
 PreRelease=0
 Special=0
@@ -126,7 +126,7 @@ CodePage=1252
 [Version Info Keys]
 CompanyName=
 FileDescription=
-FileVersion=1.22.4.3568
+FileVersion=1.22.4.3572
 InternalName=
 LegalCopyright=
 LegalTrademarks=

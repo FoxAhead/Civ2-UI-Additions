@@ -29,7 +29,7 @@ uses
   Civ2UIA_FormConsole;
 
 type
-  TPowerGraphWindow = class(TObject)
+  TPowerGraphWindow = class
   public
     MSWindow: PMSWindow;
     FontInfo1: PFontInfo;
